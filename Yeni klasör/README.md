@@ -2,14 +2,6 @@
 
 Modern, responsive, ve modüler bir online kurs platformu iskeleti. React, React Router, Bootstrap ve mock veri ile gelir.
 
-## Kurulum
-
-```bash
-npm install
-npm run dev
-```
-
-Windows PowerShell üzerinde proje klasöründe çalıştırın. Varsayılan URL: http://localhost:5173
 
 ## Özellikler
 - Ana sayfa: popüler kurslar, kategoriler
