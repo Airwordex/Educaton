@@ -1,0 +1,21 @@
+:root {
+  --hero-start: #6f42c1; /* purple */
+  --hero-end: #0d6efd;   /* primary */
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, var(--hero-start), var(--hero-end));
+}
+
+.course-card {
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+.course-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.25rem rgba(0,0,0,0.12);
+}
+
+/* Utility spacing for sections */
+section + section { margin-top: 1rem; }
+
+

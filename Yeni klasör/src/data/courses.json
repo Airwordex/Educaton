@@ -1,0 +1,53 @@
+[
+  {
+    "id": "c1",
+    "title": "Modern React ile Sıfırdan İleri Seviye",
+    "instructor": "Ayşe Yılmaz",
+    "rating": 4.7,
+    "reviews": 1243,
+    "price": 149.9,
+    "category": "Web Development",
+    "level": "Intermediate",
+    "thumbnail": "https://images.unsplash.com/photo-1518779578993-ec3579fee39f?w=800",
+    "shortDescription": "Hook'lar, Router, Context ve performans." ,
+    "description": "Bu kursta modern React ekosistemini pratik projelerle öğreneceksiniz.",
+    "content": [
+      { "type": "video", "title": "Giriş", "length": "05:12", "url": "https://player.vimeo.com/video/1084537" },
+      { "type": "video", "title": "Component Mantığı", "length": "12:31", "url": "https://player.vimeo.com/video/1084538" }
+    ]
+  },
+  {
+    "id": "c2",
+    "title": "JavaScript Derinlemesine",
+    "instructor": "Mehmet Kaya",
+    "rating": 4.8,
+    "reviews": 980,
+    "price": 129.9,
+    "category": "Programming Languages",
+    "level": "All Levels",
+    "thumbnail": "https://images.unsplash.com/photo-1517433456452-f9633a875f6f?w=800",
+    "shortDescription": "ES6+, async/await, closure ve daha fazlası.",
+    "description": "Temellerden ileri seviye JavaScript konularını kapsayan kapsamlı bir eğitim.",
+    "content": [
+      { "type": "video", "title": "Scope & Hoisting", "length": "10:22", "url": "https://player.vimeo.com/video/1084539" }
+    ]
+  },
+  {
+    "id": "c3",
+    "title": "Bootstrap 5 ile Responsive Tasarım",
+    "instructor": "Zeynep Demir",
+    "rating": 4.5,
+    "reviews": 540,
+    "price": 99.9,
+    "category": "Design",
+    "level": "Beginner",
+    "thumbnail": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800",
+    "shortDescription": "Grid, utilities ve component'lar ile hızlı prototipleme.",
+    "description": "Bootstrap 5 ile modern ve mobil uyumlu arayüzler tasarlayın.",
+    "content": [
+      { "type": "video", "title": "Bootstrap Grid", "length": "08:11", "url": "https://player.vimeo.com/video/1084540" }
+    ]
+  }
+]
+
+
