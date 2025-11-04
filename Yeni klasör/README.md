@@ -1,4 +1,4 @@
-# EduPro — Udemy Benzeri React + Bootstrap Demo
+# EduPro — Udemy 
 
 Modern, responsive, ve modüler bir online kurs platformu iskeleti. React, React Router, Bootstrap ve mock veri ile gelir.
 
